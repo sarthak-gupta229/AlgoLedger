@@ -1,0 +1,20 @@
+{
+  "platform": "leetcode",
+  "problemId": "2087",
+  "frontendId": "1934",
+  "title": "Confirmation Rate",
+  "slug": "confirmation-rate",
+  "difficulty": "Medium",
+  "topics": [
+    "Database"
+  ],
+  "companyTags": [],
+  "language": "postgresql",
+  "runtime": "352 ms",
+  "memory": "0B",
+  "submissionId": "2207463126",
+  "acceptedAt": "2026-12-01T19:52:37.432Z",
+  "updatedAt": "2026-12-01T19:52:38.463Z",
+  "url": "https://leetcode.com/problems/confirmation-rate/",
+  "version": 1
+}

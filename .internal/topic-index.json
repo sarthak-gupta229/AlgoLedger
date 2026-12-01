@@ -83,7 +83,8 @@
     "leetcode/0056-merge-intervals"
   ],
   "Database": [
-    "leetcode/1731-the-number-of-employees-which-report-to-each-employee"
+    "leetcode/1731-the-number-of-employees-which-report-to-each-employee",
+    "leetcode/1934-confirmation-rate"
   ],
   "Tree": [
     "leetcode/0669-trim-a-binary-search-tree"

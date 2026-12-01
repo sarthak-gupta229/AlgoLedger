@@ -29,6 +29,7 @@
     "leetcode/1143-longest-common-subsequence"
   ],
   "postgresql": [
-    "leetcode/1731-the-number-of-employees-which-report-to-each-employee"
+    "leetcode/1731-the-number-of-employees-which-report-to-each-employee",
+    "leetcode/1934-confirmation-rate"
   ]
 }

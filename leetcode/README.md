@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**28** problems solved — 5 Easy · 23 Medium · 0 Hard
+**29** problems solved — 5 Easy · 24 Medium · 0 Hard
 
 ## Contents
 
@@ -40,6 +40,7 @@
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium | Hash Table, String, Greedy, Counting |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy | Database |
+| 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium | Database |
 | 2498 | [Frog Jump II](2498-frog-jump-ii/README.md) | Medium | Array, Binary Search, Greedy |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Easy | Array, Math, Prefix Sum |
 
@@ -55,7 +56,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (23)
+### Medium (24)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -81,6 +82,7 @@
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Array, Two Pointers, Greedy, Sorting |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | String, Dynamic Programming, Longest Common Subsequence |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Hash Table, String, Greedy, Counting |
+| 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Database |
 | 2498 | [Frog Jump II](2498-frog-jump-ii/README.md) | Array, Binary Search, Greedy |
 
 ### Hard (0)
@@ -183,11 +185,12 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Database (1)</summary>
+<summary>Database (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy |
+| 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium |
 
 </details>
 
@@ -399,11 +402,12 @@ _No problems solved yet._
 ## By Language
 
 <details>
-<summary>postgresql (1)</summary>
+<summary>postgresql (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy |
+| 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium |
 
 </details>
 
@@ -446,6 +450,7 @@ _No problems solved yet._
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium | 2026-12-01 |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | 2026-12-01 |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium | 2026-12-01 |
 | 0120 | [Triangle](0120-triangle/README.md) | Medium | 2026-12-01 |
@@ -460,4 +465,3 @@ _No problems solved yet._
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | 2026-11-03 |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium | 2026-10-31 |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | 2026-10-30 |
-| 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Easy | 2026-10-29 |

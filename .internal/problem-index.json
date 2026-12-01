@@ -389,5 +389,17 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-01T14:02:52.091Z"
+  },
+  {
+    "folderId": "leetcode/1934-confirmation-rate",
+    "frontendId": "1934",
+    "title": "Confirmation Rate",
+    "slug": "confirmation-rate",
+    "difficulty": "Medium",
+    "topics": [
+      "Database"
+    ],
+    "language": "postgresql",
+    "acceptedAt": "2026-12-01T19:52:37.432Z"
   }
 ]
