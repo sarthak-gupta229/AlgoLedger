@@ -361,5 +361,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-01T06:13:55.124Z"
+  },
+  {
+    "folderId": "leetcode/0931-minimum-falling-path-sum",
+    "frontendId": "931",
+    "title": "Minimum Falling Path Sum",
+    "slug": "minimum-falling-path-sum",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-01T07:05:22.333Z"
   }
 ]

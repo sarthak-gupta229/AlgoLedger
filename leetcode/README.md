@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**26** problems solved — 5 Easy · 21 Medium · 0 Hard
+**27** problems solved — 5 Easy · 22 Medium · 0 Hard
 
 ## Contents
 
@@ -35,6 +35,7 @@
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy | Array, Greedy |
+| 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium | Array, Dynamic Programming, Matrix |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium | Array, Two Pointers, Greedy, Sorting |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium | Hash Table, String, Greedy, Counting |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy | Database |
@@ -53,7 +54,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (21)
+### Medium (22)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -75,6 +76,7 @@
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Array, Dynamic Programming, Greedy, Sorting |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
+| 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Array, Dynamic Programming, Matrix |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Array, Two Pointers, Greedy, Sorting |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Hash Table, String, Greedy, Counting |
 | 2498 | [Frog Jump II](2498-frog-jump-ii/README.md) | Array, Binary Search, Greedy |
@@ -86,7 +88,7 @@ _No problems solved yet._
 ## By Topic
 
 <details>
-<summary>Array (19)</summary>
+<summary>Array (20)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -106,6 +108,7 @@ _No problems solved yet._
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy |
+| 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
 | 2498 | [Frog Jump II](2498-frog-jump-ii/README.md) | Medium |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Easy |
@@ -205,7 +208,7 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Dynamic Programming (13)</summary>
+<summary>Dynamic Programming (14)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -222,6 +225,7 @@ _No problems solved yet._
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
+| 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 
 </details>
 
@@ -289,12 +293,13 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Matrix (2)</summary>
+<summary>Matrix (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
+| 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 
 </details>
 
@@ -390,7 +395,7 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>python3 (25)</summary>
+<summary>python3 (26)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -415,6 +420,7 @@ _No problems solved yet._
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy |
+| 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium |
 | 2498 | [Frog Jump II](2498-frog-jump-ii/README.md) | Medium |
@@ -426,6 +432,7 @@ _No problems solved yet._
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium | 2026-12-01 |
 | 0120 | [Triangle](0120-triangle/README.md) | Medium | 2026-12-01 |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium | 2026-11-26 |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium | 2026-11-25 |
@@ -440,4 +447,3 @@ _No problems solved yet._
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | 2026-10-30 |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Easy | 2026-10-29 |
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium | 2026-10-29 |
-| 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium | 2026-10-29 |

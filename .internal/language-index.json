@@ -24,7 +24,8 @@
     "leetcode/2498-frog-jump-ii",
     "leetcode/0213-house-robber-ii",
     "leetcode/0064-minimum-path-sum",
-    "leetcode/0120-triangle"
+    "leetcode/0120-triangle",
+    "leetcode/0931-minimum-falling-path-sum"
   ],
   "postgresql": [
     "leetcode/1731-the-number-of-employees-which-report-to-each-employee"
