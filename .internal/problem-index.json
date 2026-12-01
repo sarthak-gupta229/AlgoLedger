@@ -348,5 +348,18 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-11-25T06:43:24.339Z"
+  },
+  {
+    "folderId": "leetcode/0120-triangle",
+    "frontendId": "120",
+    "title": "Triangle",
+    "slug": "triangle",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Dynamic Programming"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-01T06:13:55.124Z"
   }
 ]

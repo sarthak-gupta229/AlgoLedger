@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**25** problems solved — 5 Easy · 20 Medium · 0 Hard
+**26** problems solved — 5 Easy · 21 Medium · 0 Hard
 
 ## Contents
 
@@ -25,6 +25,7 @@
 | 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy | Math, Dynamic Programming, Memoization |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium | String, Dynamic Programming |
 | 0093 | [Restore IP Addresses](0093-restore-ip-addresses/README.md) | Medium | String, Backtracking |
+| 0120 | [Triangle](0120-triangle/README.md) | Medium | Array, Dynamic Programming |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | Array, Dynamic Programming |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium | Array, Dynamic Programming |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
@@ -52,7 +53,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (20)
+### Medium (21)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -66,6 +67,7 @@
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Array, Dynamic Programming, Matrix |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | String, Dynamic Programming |
 | 0093 | [Restore IP Addresses](0093-restore-ip-addresses/README.md) | String, Backtracking |
+| 0120 | [Triangle](0120-triangle/README.md) | Array, Dynamic Programming |
 | 0198 | [House Robber](0198-house-robber/README.md) | Array, Dynamic Programming |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Array, Dynamic Programming |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
@@ -84,7 +86,7 @@ _No problems solved yet._
 ## By Topic
 
 <details>
-<summary>Array (18)</summary>
+<summary>Array (19)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -95,6 +97,7 @@ _No problems solved yet._
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
+| 0120 | [Triangle](0120-triangle/README.md) | Medium |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
@@ -202,7 +205,7 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Dynamic Programming (12)</summary>
+<summary>Dynamic Programming (13)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -213,6 +216,7 @@ _No problems solved yet._
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
 | 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium |
+| 0120 | [Triangle](0120-triangle/README.md) | Medium |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
@@ -386,7 +390,7 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>python3 (24)</summary>
+<summary>python3 (25)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -401,6 +405,7 @@ _No problems solved yet._
 | 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium |
 | 0093 | [Restore IP Addresses](0093-restore-ip-addresses/README.md) | Medium |
+| 0120 | [Triangle](0120-triangle/README.md) | Medium |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
@@ -421,6 +426,7 @@ _No problems solved yet._
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0120 | [Triangle](0120-triangle/README.md) | Medium | 2026-12-01 |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium | 2026-11-26 |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium | 2026-11-25 |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium | 2026-11-25 |
@@ -435,4 +441,3 @@ _No problems solved yet._
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Easy | 2026-10-29 |
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium | 2026-10-29 |
 | 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium | 2026-10-29 |
-| 0045 | [Jump Game II](0045-jump-game-ii/README.md) | Medium | 2026-10-28 |

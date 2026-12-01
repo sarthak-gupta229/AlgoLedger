@@ -16,7 +16,8 @@
     "leetcode/0070-climbing-stairs",
     "leetcode/0198-house-robber",
     "leetcode/0213-house-robber-ii",
-    "leetcode/0064-minimum-path-sum"
+    "leetcode/0064-minimum-path-sum",
+    "leetcode/0120-triangle"
   ],
   "Array": [
     "leetcode/0215-kth-largest-element-in-an-array",
@@ -36,7 +37,8 @@
     "leetcode/0198-house-robber",
     "leetcode/2498-frog-jump-ii",
     "leetcode/0213-house-robber-ii",
-    "leetcode/0064-minimum-path-sum"
+    "leetcode/0064-minimum-path-sum",
+    "leetcode/0120-triangle"
   ],
   "Divide and Conquer": [
     "leetcode/0215-kth-largest-element-in-an-array"
