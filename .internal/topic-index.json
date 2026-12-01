@@ -2,7 +2,8 @@
   "String": [
     "leetcode/0091-decode-ways",
     "leetcode/0093-restore-ip-addresses",
-    "leetcode/1400-construct-k-palindrome-strings"
+    "leetcode/1400-construct-k-palindrome-strings",
+    "leetcode/1143-longest-common-subsequence"
   ],
   "Dynamic Programming": [
     "leetcode/0091-decode-ways",
@@ -18,7 +19,8 @@
     "leetcode/0213-house-robber-ii",
     "leetcode/0064-minimum-path-sum",
     "leetcode/0120-triangle",
-    "leetcode/0931-minimum-falling-path-sum"
+    "leetcode/0931-minimum-falling-path-sum",
+    "leetcode/1143-longest-common-subsequence"
   ],
   "Array": [
     "leetcode/0215-kth-largest-element-in-an-array",
@@ -132,5 +134,8 @@
   ],
   "Memoization": [
     "leetcode/0070-climbing-stairs"
+  ],
+  "Longest Common Subsequence": [
+    "leetcode/1143-longest-common-subsequence"
   ]
 }

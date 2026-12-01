@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "1250",
+  "frontendId": "1143",
+  "title": "Longest Common Subsequence",
+  "slug": "longest-common-subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "String",
+    "Dynamic Programming",
+    "Longest Common Subsequence"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "1016 ms",
+  "memory": "57.5 MB",
+  "submissionId": "2207219359",
+  "acceptedAt": "2026-12-01T14:02:52.091Z",
+  "updatedAt": "2026-12-01T14:02:53.162Z",
+  "url": "https://leetcode.com/problems/longest-common-subsequence/",
+  "version": 1
+}
