@@ -12,11 +12,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "1016 ms",
-  "memory": "57.5 MB",
-  "submissionId": "2207219359",
-  "acceptedAt": "2026-12-01T14:02:52.091Z",
-  "updatedAt": "2026-12-01T14:02:53.162Z",
+  "runtime": "594 ms",
+  "memory": "45.1 MB",
+  "submissionId": "2207730880",
+  "acceptedAt": "2026-12-02T07:30:49.536Z",
+  "updatedAt": "2026-12-02T07:30:50.561Z",
   "url": "https://leetcode.com/problems/longest-common-subsequence/",
-  "version": 1
+  "version": 2
 }
