@@ -6,9 +6,9 @@
 
 | Field | Value |
 | --- | --- |
-| Runtime | 594 ms |
-| Memory | 45.1 MB |
-| Submission Date | 2026-12-02T07:30:49.536Z |
+| Runtime | 572 ms |
+| Memory | 45.2 MB |
+| Submission Date | 2026-12-02T07:31:14.726Z |
 | Platform | leetcode |
 
 ## Problem Statement
@@ -97,6 +97,7 @@ class Solution:
     #         return dp[idx1][idx2]
     #     return f(n-1,m-1)
 
+    #tabulation
     def longestCommonSubsequence(self, text1: str, text2: str) -> int:
         n=len(text1)
         m=len(text2)

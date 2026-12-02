@@ -1,5 +1,5 @@
-# Runtime: 594 ms
-# Memory: 45.1 MB
+# Runtime: 572 ms
+# Memory: 45.2 MB
 
 class Solution:
 
@@ -20,6 +20,7 @@ class Solution:
     #         return dp[idx1][idx2]
     #     return f(n-1,m-1)
 
+    #tabulation
     def longestCommonSubsequence(self, text1: str, text2: str) -> int:
         n=len(text1)
         m=len(text2)
