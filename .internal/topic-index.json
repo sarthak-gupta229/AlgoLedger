@@ -4,7 +4,8 @@
     "leetcode/0093-restore-ip-addresses",
     "leetcode/1400-construct-k-palindrome-strings",
     "leetcode/1143-longest-common-subsequence",
-    "leetcode/0516-longest-palindromic-subsequence"
+    "leetcode/0516-longest-palindromic-subsequence",
+    "leetcode/1312-minimum-insertion-steps-to-make-a-string-palindrome"
   ],
   "Dynamic Programming": [
     "leetcode/0091-decode-ways",
@@ -22,7 +23,8 @@
     "leetcode/0120-triangle",
     "leetcode/0931-minimum-falling-path-sum",
     "leetcode/1143-longest-common-subsequence",
-    "leetcode/0516-longest-palindromic-subsequence"
+    "leetcode/0516-longest-palindromic-subsequence",
+    "leetcode/1312-minimum-insertion-steps-to-make-a-string-palindrome"
   ],
   "Array": [
     "leetcode/0215-kth-largest-element-in-an-array",

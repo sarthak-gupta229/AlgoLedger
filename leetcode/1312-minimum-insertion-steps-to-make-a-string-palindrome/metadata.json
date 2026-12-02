@@ -1,0 +1,21 @@
+{
+  "platform": "leetcode",
+  "problemId": "1437",
+  "frontendId": "1312",
+  "title": "Minimum Insertion Steps to Make a String Palindrome",
+  "slug": "minimum-insertion-steps-to-make-a-string-palindrome",
+  "difficulty": "Hard",
+  "topics": [
+    "String",
+    "Dynamic Programming"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "1354 ms",
+  "memory": "36.7 MB",
+  "submissionId": "2207752070",
+  "acceptedAt": "2026-12-02T08:12:58.036Z",
+  "updatedAt": "2026-12-02T08:12:59.043Z",
+  "url": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/",
+  "version": 1
+}

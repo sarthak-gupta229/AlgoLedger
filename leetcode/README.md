@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**30** problems solved — 5 Easy · 25 Medium · 0 Hard
+**31** problems solved — 5 Easy · 25 Medium · 1 Hard
 
 ## Contents
 
@@ -39,6 +39,7 @@
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium | Array, Dynamic Programming, Matrix |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium | Array, Two Pointers, Greedy, Sorting |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | String, Dynamic Programming |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium | Hash Table, String, Greedy, Counting |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy | Database |
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium | Database |
@@ -87,9 +88,11 @@
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Database |
 | 2498 | [Frog Jump II](2498-frog-jump-ii/README.md) | Array, Binary Search, Greedy |
 
-### Hard (0)
+### Hard (1)
 
-_No problems solved yet._
+| # | Title | Topics |
+| --- | --- | --- |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | String, Dynamic Programming |
 
 ## By Topic
 
@@ -215,7 +218,7 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Dynamic Programming (16)</summary>
+<summary>Dynamic Programming (17)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -235,6 +238,7 @@ _No problems solved yet._
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard |
 
 </details>
 
@@ -372,7 +376,7 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>String (5)</summary>
+<summary>String (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -380,6 +384,7 @@ _No problems solved yet._
 | 0093 | [Restore IP Addresses](0093-restore-ip-addresses/README.md) | Medium |
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium |
 
 </details>
@@ -416,7 +421,7 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>python3 (28)</summary>
+<summary>python3 (29)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -445,6 +450,7 @@ _No problems solved yet._
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium |
 | 2498 | [Frog Jump II](2498-frog-jump-ii/README.md) | Medium |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Easy |
@@ -455,6 +461,7 @@ _No problems solved yet._
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | 2026-12-02 |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | 2026-12-02 |
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | 2026-12-02 |
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium | 2026-12-01 |
@@ -469,4 +476,3 @@ _No problems solved yet._
 | 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy | 2026-11-24 |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | 2026-11-16 |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | 2026-11-03 |
-| 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium | 2026-10-31 |

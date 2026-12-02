@@ -1,9 +1,9 @@
 {
-  "totalSolved": 30,
+  "totalSolved": 31,
   "byDifficulty": {
     "Easy": 5,
     "Medium": 25,
-    "Hard": 0
+    "Hard": 1
   },
   "currentStreak": 2,
   "longestStreak": 5,
@@ -27,6 +27,6 @@
     "2026-11-25": 3,
     "2026-11-26": 1,
     "2026-12-01": 4,
-    "2026-12-02": 3
+    "2026-12-02": 4
   }
 }
