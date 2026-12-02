@@ -1,0 +1,21 @@
+{
+  "platform": "leetcode",
+  "problemId": "188",
+  "frontendId": "188",
+  "title": "Best Time to Buy and Sell Stock IV",
+  "slug": "best-time-to-buy-and-sell-stock-iv",
+  "difficulty": "Hard",
+  "topics": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "274 ms",
+  "memory": "36.7 MB",
+  "submissionId": "2207894950",
+  "acceptedAt": "2026-12-02T12:31:48.190Z",
+  "updatedAt": "2026-12-02T12:31:49.485Z",
+  "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+  "version": 1
+}
