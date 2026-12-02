@@ -26,7 +26,8 @@
     "leetcode/1143-longest-common-subsequence",
     "leetcode/0516-longest-palindromic-subsequence",
     "leetcode/1312-minimum-insertion-steps-to-make-a-string-palindrome",
-    "leetcode/0583-delete-operation-for-two-strings"
+    "leetcode/0583-delete-operation-for-two-strings",
+    "leetcode/0121-best-time-to-buy-and-sell-stock"
   ],
   "Array": [
     "leetcode/0215-kth-largest-element-in-an-array",
@@ -48,7 +49,8 @@
     "leetcode/0213-house-robber-ii",
     "leetcode/0064-minimum-path-sum",
     "leetcode/0120-triangle",
-    "leetcode/0931-minimum-falling-path-sum"
+    "leetcode/0931-minimum-falling-path-sum",
+    "leetcode/0121-best-time-to-buy-and-sell-stock"
   ],
   "Divide and Conquer": [
     "leetcode/0215-kth-largest-element-in-an-array"
