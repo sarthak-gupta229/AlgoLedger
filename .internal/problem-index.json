@@ -427,5 +427,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-02T08:12:58.036Z"
+  },
+  {
+    "folderId": "leetcode/0583-delete-operation-for-two-strings",
+    "frontendId": "583",
+    "title": "Delete Operation for Two Strings",
+    "slug": "delete-operation-for-two-strings",
+    "difficulty": "Medium",
+    "topics": [
+      "String",
+      "Dynamic Programming",
+      "Longest Common Subsequence"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-02T08:49:22.440Z"
   }
 ]

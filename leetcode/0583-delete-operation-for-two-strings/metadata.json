@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "583",
+  "frontendId": "583",
+  "title": "Delete Operation for Two Strings",
+  "slug": "delete-operation-for-two-strings",
+  "difficulty": "Medium",
+  "topics": [
+    "String",
+    "Dynamic Programming",
+    "Longest Common Subsequence"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "146 ms",
+  "memory": "25.2 MB",
+  "submissionId": "2207772333",
+  "acceptedAt": "2026-12-02T08:49:22.440Z",
+  "updatedAt": "2026-12-02T08:49:23.405Z",
+  "url": "https://leetcode.com/problems/delete-operation-for-two-strings/",
+  "version": 1
+}
