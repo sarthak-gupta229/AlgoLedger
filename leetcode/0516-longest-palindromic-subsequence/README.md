@@ -6,9 +6,9 @@
 
 | Field | Value |
 | --- | --- |
-| Runtime | 1649 ms |
-| Memory | 101.7 MB |
-| Submission Date | 2026-12-02T07:25:13.423Z |
+| Runtime | 1576 ms |
+| Memory | 101.9 MB |
+| Submission Date | 2026-12-02T08:17:56.090Z |
 | Platform | leetcode |
 
 ## Problem Statement
@@ -75,8 +75,36 @@ class Solution:
             else:
                 dp[idx1][idx2]=0+max(f(idx1-1,idx2),f(idx1,idx2-1))
             return dp[idx1][idx2]
-        return f(n-1,n-1)
-        
+        return f(n-1,n-1) 
+
+    #tabulation
+    # def longestCommonSubsequence(self, text1: str, text2: str) -> int:
+    #     n = len(text1)
+    #     m = len(text2)
+
+    #     dp = [[-1 for _ in range(m+1)] for _ in range(n+1)]
+
+    #     for ind2 in range(0, m+1):
+    #         dp[0][ind2] = 0
+
+    #     for ind1 in range(0, n+1):
+    #         dp[ind1][0] = 0
+
+    #     for ind1 in range(1, n+1):
+    #         for ind2 in range(1, m+1):
+    #             if text1[ind1-1] == text2[ind2-1]:
+    #                 dp[ind1][ind2] = 1 + dp[ind1-1][ind2-1]
+    #             else:
+    #                 dp[ind1][ind2] = max(dp[ind1-1][ind2],
+    #                                     dp[ind1][ind2-1])
+
+    #     return dp[n][m]
+
+    # def longestPalindromeSubseq(self, s: str) -> int:
+    #     s1 = s
+    #     s2 = s[::-1]
+
+    #     return self.longestCommonSubsequence(s1, s2)
 ```
 
 [View on LeetCode](https://leetcode.com/problems/longest-palindromic-subsequence/)
