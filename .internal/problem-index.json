@@ -454,5 +454,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-02T09:41:58.726Z"
+  },
+  {
+    "folderId": "leetcode/0122-best-time-to-buy-and-sell-stock-ii",
+    "frontendId": "122",
+    "title": "Best Time to Buy and Sell Stock II",
+    "slug": "best-time-to-buy-and-sell-stock-ii",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Dynamic Programming",
+      "Greedy"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-02T10:30:59.071Z"
   }
 ]

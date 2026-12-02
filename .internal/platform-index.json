@@ -32,6 +32,7 @@
     "leetcode/0516-longest-palindromic-subsequence",
     "leetcode/1312-minimum-insertion-steps-to-make-a-string-palindrome",
     "leetcode/0583-delete-operation-for-two-strings",
-    "leetcode/0121-best-time-to-buy-and-sell-stock"
+    "leetcode/0121-best-time-to-buy-and-sell-stock",
+    "leetcode/0122-best-time-to-buy-and-sell-stock-ii"
   ]
 }
