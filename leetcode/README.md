@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**29** problems solved — 5 Easy · 24 Medium · 0 Hard
+**30** problems solved — 5 Easy · 25 Medium · 0 Hard
 
 ## Contents
 
@@ -32,6 +32,7 @@
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium | Array, Dynamic Programming, Greedy, Sorting |
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy | Array, Two Pointers, Greedy, Sorting, Quicksort |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | String, Dynamic Programming |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy | Array, Greedy |
@@ -56,7 +57,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (24)
+### Medium (25)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -76,6 +77,7 @@
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Array, Dynamic Programming, Greedy, Sorting |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | String, Dynamic Programming |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Array, Dynamic Programming, Matrix |
@@ -213,7 +215,7 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Dynamic Programming (15)</summary>
+<summary>Dynamic Programming (16)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -229,6 +231,7 @@ _No problems solved yet._
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
@@ -369,12 +372,13 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>String (4)</summary>
+<summary>String (5)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium |
 | 0093 | [Restore IP Addresses](0093-restore-ip-addresses/README.md) | Medium |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium |
 
@@ -412,7 +416,7 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>python3 (27)</summary>
+<summary>python3 (28)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -434,6 +438,7 @@ _No problems solved yet._
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium |
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy |
@@ -450,6 +455,7 @@ _No problems solved yet._
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | 2026-12-02 |
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium | 2026-12-01 |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | 2026-12-01 |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium | 2026-12-01 |
@@ -464,4 +470,3 @@ _No problems solved yet._
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | 2026-11-16 |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | 2026-11-03 |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium | 2026-10-31 |
-| 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | 2026-10-30 |

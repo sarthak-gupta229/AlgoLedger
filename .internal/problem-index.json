@@ -401,5 +401,18 @@
     ],
     "language": "postgresql",
     "acceptedAt": "2026-12-01T19:52:37.432Z"
+  },
+  {
+    "folderId": "leetcode/0516-longest-palindromic-subsequence",
+    "frontendId": "516",
+    "title": "Longest Palindromic Subsequence",
+    "slug": "longest-palindromic-subsequence",
+    "difficulty": "Medium",
+    "topics": [
+      "String",
+      "Dynamic Programming"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-02T07:25:13.423Z"
   }
 ]

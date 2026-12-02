@@ -28,6 +28,7 @@
     "leetcode/0120-triangle",
     "leetcode/0931-minimum-falling-path-sum",
     "leetcode/1143-longest-common-subsequence",
-    "leetcode/1934-confirmation-rate"
+    "leetcode/1934-confirmation-rate",
+    "leetcode/0516-longest-palindromic-subsequence"
   ]
 }
