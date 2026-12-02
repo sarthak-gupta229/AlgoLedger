@@ -1,0 +1,21 @@
+{
+  "platform": "leetcode",
+  "problemId": "123",
+  "frontendId": "123",
+  "title": "Best Time to Buy and Sell Stock III",
+  "slug": "best-time-to-buy-and-sell-stock-iii",
+  "difficulty": "Hard",
+  "topics": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "2609 ms",
+  "memory": "141.3 MB",
+  "submissionId": "2207853976",
+  "acceptedAt": "2026-12-02T11:05:11.715Z",
+  "updatedAt": "2026-12-02T11:05:13.311Z",
+  "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/",
+  "version": 1
+}
