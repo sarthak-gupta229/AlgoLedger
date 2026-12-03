@@ -33,7 +33,8 @@
     "leetcode/0121-best-time-to-buy-and-sell-stock",
     "leetcode/0122-best-time-to-buy-and-sell-stock-ii",
     "leetcode/0123-best-time-to-buy-and-sell-stock-iii",
-    "leetcode/0188-best-time-to-buy-and-sell-stock-iv"
+    "leetcode/0188-best-time-to-buy-and-sell-stock-iv",
+    "leetcode/0994-rotting-oranges"
   ],
   "postgresql": [
     "leetcode/1731-the-number-of-employees-which-report-to-each-employee",

@@ -56,7 +56,8 @@
     "leetcode/0121-best-time-to-buy-and-sell-stock",
     "leetcode/0122-best-time-to-buy-and-sell-stock-ii",
     "leetcode/0123-best-time-to-buy-and-sell-stock-iii",
-    "leetcode/0188-best-time-to-buy-and-sell-stock-iv"
+    "leetcode/0188-best-time-to-buy-and-sell-stock-iv",
+    "leetcode/0994-rotting-oranges"
   ],
   "Divide and Conquer": [
     "leetcode/0215-kth-largest-element-in-an-array"
@@ -139,7 +140,8 @@
   "Matrix": [
     "leetcode/0063-unique-paths-ii",
     "leetcode/0064-minimum-path-sum",
-    "leetcode/0931-minimum-falling-path-sum"
+    "leetcode/0931-minimum-falling-path-sum",
+    "leetcode/0994-rotting-oranges"
   ],
   "Binary Search": [
     "leetcode/0300-longest-increasing-subsequence",
@@ -154,5 +156,8 @@
   "Longest Common Subsequence": [
     "leetcode/1143-longest-common-subsequence",
     "leetcode/0583-delete-operation-for-two-strings"
+  ],
+  "Breadth-First Search": [
+    "leetcode/0994-rotting-oranges"
   ]
 }

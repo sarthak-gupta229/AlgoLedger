@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "1036",
+  "frontendId": "994",
+  "title": "Rotting Oranges",
+  "slug": "rotting-oranges",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Breadth-First Search",
+    "Matrix"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "2 ms",
+  "memory": "19.1 MB",
+  "submissionId": "2208707583",
+  "acceptedAt": "2026-12-03T14:59:19.904Z",
+  "updatedAt": "2026-12-03T14:59:20.948Z",
+  "url": "https://leetcode.com/problems/rotting-oranges/",
+  "version": 1
+}
