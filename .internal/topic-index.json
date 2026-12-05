@@ -107,7 +107,8 @@
   ],
   "Depth-First Search": [
     "leetcode/0669-trim-a-binary-search-tree",
-    "leetcode/0207-course-schedule"
+    "leetcode/0207-course-schedule",
+    "leetcode/0210-course-schedule-ii"
   ],
   "Binary Search Tree": [
     "leetcode/0669-trim-a-binary-search-tree"
@@ -160,13 +161,16 @@
   ],
   "Breadth-First Search": [
     "leetcode/0994-rotting-oranges",
-    "leetcode/0207-course-schedule"
+    "leetcode/0207-course-schedule",
+    "leetcode/0210-course-schedule-ii"
   ],
   "Graph Theory": [
-    "leetcode/0207-course-schedule"
+    "leetcode/0207-course-schedule",
+    "leetcode/0210-course-schedule-ii"
   ],
   "Topological Sort": [
-    "leetcode/0207-course-schedule"
+    "leetcode/0207-course-schedule",
+    "leetcode/0210-course-schedule-ii"
   ],
   "Directed Acyclic Graph": [
     "leetcode/0207-course-schedule"

@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "210",
+  "frontendId": "210",
+  "title": "Course Schedule II",
+  "slug": "course-schedule-ii",
+  "difficulty": "Medium",
+  "topics": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Topological Sort"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "4 ms",
+  "memory": "20.1 MB",
+  "submissionId": "2210298486",
+  "acceptedAt": "2026-12-05T19:07:24.843Z",
+  "updatedAt": "2026-12-05T19:07:26.190Z",
+  "url": "https://leetcode.com/problems/course-schedule-ii/",
+  "version": 1
+}

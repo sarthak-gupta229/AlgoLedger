@@ -524,5 +524,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-05T18:55:23.073Z"
+  },
+  {
+    "folderId": "leetcode/0210-course-schedule-ii",
+    "frontendId": "210",
+    "title": "Course Schedule II",
+    "slug": "course-schedule-ii",
+    "difficulty": "Medium",
+    "topics": [
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Graph Theory",
+      "Topological Sort"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-05T19:07:24.843Z"
   }
 ]
