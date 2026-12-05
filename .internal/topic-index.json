@@ -106,7 +106,8 @@
     "leetcode/0669-trim-a-binary-search-tree"
   ],
   "Depth-First Search": [
-    "leetcode/0669-trim-a-binary-search-tree"
+    "leetcode/0669-trim-a-binary-search-tree",
+    "leetcode/0207-course-schedule"
   ],
   "Binary Search Tree": [
     "leetcode/0669-trim-a-binary-search-tree"
@@ -158,6 +159,16 @@
     "leetcode/0583-delete-operation-for-two-strings"
   ],
   "Breadth-First Search": [
-    "leetcode/0994-rotting-oranges"
+    "leetcode/0994-rotting-oranges",
+    "leetcode/0207-course-schedule"
+  ],
+  "Graph Theory": [
+    "leetcode/0207-course-schedule"
+  ],
+  "Topological Sort": [
+    "leetcode/0207-course-schedule"
+  ],
+  "Directed Acyclic Graph": [
+    "leetcode/0207-course-schedule"
   ]
 }

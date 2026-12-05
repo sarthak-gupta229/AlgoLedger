@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**37** problems solved — 6 Easy · 28 Medium · 3 Hard
+**38** problems solved — 6 Easy · 29 Medium · 3 Hard
 
 ## Contents
 
@@ -31,6 +31,7 @@
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Array, Dynamic Programming |
 | 0188 | [Best Time to Buy and Sell Stock IV](0188-best-time-to-buy-and-sell-stock-iv/README.md) | Hard | Array, Dynamic Programming |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | Array, Dynamic Programming |
+| 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium | Array, Dynamic Programming |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence |
@@ -65,7 +66,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (28)
+### Medium (29)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -82,6 +83,7 @@
 | 0120 | [Triangle](0120-triangle/README.md) | Array, Dynamic Programming |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Array, Dynamic Programming, Greedy |
 | 0198 | [House Robber](0198-house-robber/README.md) | Array, Dynamic Programming |
+| 0207 | [Course Schedule](0207-course-schedule/README.md) | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Array, Dynamic Programming |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence |
@@ -180,10 +182,11 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (1)</summary>
+<summary>Breadth-First Search (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 
 </details>
@@ -226,11 +229,21 @@
 </details>
 
 <details>
-<summary>Depth-First Search (1)</summary>
+<summary>Depth-First Search (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium |
+
+</details>
+
+<details>
+<summary>Directed Acyclic Graph (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 
 </details>
 
@@ -270,6 +283,15 @@
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard |
+
+</details>
+
+<details>
+<summary>Graph Theory (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 
 </details>
 
@@ -425,6 +447,15 @@
 </details>
 
 <details>
+<summary>Topological Sort (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
+
+</details>
+
+<details>
 <summary>Tree (1)</summary>
 
 | # | Title | Difficulty |
@@ -456,7 +487,7 @@
 </details>
 
 <details>
-<summary>python3 (35)</summary>
+<summary>python3 (36)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -477,6 +508,7 @@
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
 | 0188 | [Best Time to Buy and Sell Stock IV](0188-best-time-to-buy-and-sell-stock-iv/README.md) | Hard |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium |
+| 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
@@ -502,6 +534,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium | 2026-12-05 |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-03 |
 | 0188 | [Best Time to Buy and Sell Stock IV](0188-best-time-to-buy-and-sell-stock-iv/README.md) | Hard | 2026-12-02 |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | 2026-12-02 |
@@ -516,4 +549,3 @@
 | 0120 | [Triangle](0120-triangle/README.md) | Medium | 2026-12-01 |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium | 2026-11-26 |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium | 2026-11-25 |
-| 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium | 2026-11-25 |
