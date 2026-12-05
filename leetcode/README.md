@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**39** problems solved — 6 Easy · 30 Medium · 3 Hard
+**40** problems solved — 6 Easy · 31 Medium · 3 Hard
 
 ## Contents
 
@@ -42,6 +42,7 @@
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
+| 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Kosaraju's Algorithm, Tarjan's SCC Algorithm |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy | Array, Greedy |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium | Array, Dynamic Programming, Matrix |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium | Array, Two Pointers, Greedy, Sorting |
@@ -67,7 +68,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (30)
+### Medium (31)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -94,6 +95,7 @@
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | String, Dynamic Programming, Longest Common Subsequence |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
+| 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Kosaraju's Algorithm, Tarjan's SCC Algorithm |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Array, Dynamic Programming, Matrix |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Array, Two Pointers, Greedy, Sorting |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Array, Breadth-First Search, Matrix |
@@ -184,12 +186,13 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (3)</summary>
+<summary>Breadth-First Search (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium |
+| 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 
 </details>
@@ -232,13 +235,14 @@
 </details>
 
 <details>
-<summary>Depth-First Search (3)</summary>
+<summary>Depth-First Search (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium |
+| 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
 
 </details>
 
@@ -291,12 +295,13 @@
 </details>
 
 <details>
-<summary>Graph Theory (2)</summary>
+<summary>Graph Theory (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium |
+| 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
 
 </details>
 
@@ -341,6 +346,15 @@
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
+
+</details>
+
+<details>
+<summary>Kosaraju's Algorithm (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
 
 </details>
 
@@ -452,12 +466,22 @@
 </details>
 
 <details>
-<summary>Topological Sort (2)</summary>
+<summary>Tarjan's SCC Algorithm (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
+
+</details>
+
+<details>
+<summary>Topological Sort (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium |
+| 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
 
 </details>
 
@@ -493,7 +517,7 @@
 </details>
 
 <details>
-<summary>python3 (37)</summary>
+<summary>python3 (38)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -525,6 +549,7 @@
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium |
+| 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
@@ -541,6 +566,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium | 2026-12-05 |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium | 2026-12-05 |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium | 2026-12-05 |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-03 |
@@ -555,4 +581,3 @@
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium | 2026-12-01 |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium | 2026-12-01 |
 | 0120 | [Triangle](0120-triangle/README.md) | Medium | 2026-12-01 |
-| 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium | 2026-11-26 |

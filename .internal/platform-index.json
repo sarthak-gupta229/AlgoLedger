@@ -38,6 +38,7 @@
     "leetcode/0188-best-time-to-buy-and-sell-stock-iv",
     "leetcode/0994-rotting-oranges",
     "leetcode/0207-course-schedule",
-    "leetcode/0210-course-schedule-ii"
+    "leetcode/0210-course-schedule-ii",
+    "leetcode/0802-find-eventual-safe-states"
   ]
 }

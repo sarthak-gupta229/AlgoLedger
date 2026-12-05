@@ -539,5 +539,22 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-05T19:07:24.843Z"
+  },
+  {
+    "folderId": "leetcode/0802-find-eventual-safe-states",
+    "frontendId": "802",
+    "title": "Find Eventual Safe States",
+    "slug": "find-eventual-safe-states",
+    "difficulty": "Medium",
+    "topics": [
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Graph Theory",
+      "Topological Sort",
+      "Kosaraju's Algorithm",
+      "Tarjan's SCC Algorithm"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-05T20:54:44.283Z"
   }
 ]

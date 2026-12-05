@@ -1,0 +1,25 @@
+{
+  "platform": "leetcode",
+  "problemId": "820",
+  "frontendId": "802",
+  "title": "Find Eventual Safe States",
+  "slug": "find-eventual-safe-states",
+  "difficulty": "Medium",
+  "topics": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Topological Sort",
+    "Kosaraju's Algorithm",
+    "Tarjan's SCC Algorithm"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "52 ms",
+  "memory": "26 MB",
+  "submissionId": "2210336753",
+  "acceptedAt": "2026-12-05T20:54:44.283Z",
+  "updatedAt": "2026-12-05T20:54:45.474Z",
+  "url": "https://leetcode.com/problems/find-eventual-safe-states/",
+  "version": 1
+}

@@ -108,7 +108,8 @@
   "Depth-First Search": [
     "leetcode/0669-trim-a-binary-search-tree",
     "leetcode/0207-course-schedule",
-    "leetcode/0210-course-schedule-ii"
+    "leetcode/0210-course-schedule-ii",
+    "leetcode/0802-find-eventual-safe-states"
   ],
   "Binary Search Tree": [
     "leetcode/0669-trim-a-binary-search-tree"
@@ -162,17 +163,26 @@
   "Breadth-First Search": [
     "leetcode/0994-rotting-oranges",
     "leetcode/0207-course-schedule",
-    "leetcode/0210-course-schedule-ii"
+    "leetcode/0210-course-schedule-ii",
+    "leetcode/0802-find-eventual-safe-states"
   ],
   "Graph Theory": [
     "leetcode/0207-course-schedule",
-    "leetcode/0210-course-schedule-ii"
+    "leetcode/0210-course-schedule-ii",
+    "leetcode/0802-find-eventual-safe-states"
   ],
   "Topological Sort": [
     "leetcode/0207-course-schedule",
-    "leetcode/0210-course-schedule-ii"
+    "leetcode/0210-course-schedule-ii",
+    "leetcode/0802-find-eventual-safe-states"
   ],
   "Directed Acyclic Graph": [
     "leetcode/0207-course-schedule"
+  ],
+  "Kosaraju's Algorithm": [
+    "leetcode/0802-find-eventual-safe-states"
+  ],
+  "Tarjan's SCC Algorithm": [
+    "leetcode/0802-find-eventual-safe-states"
   ]
 }
