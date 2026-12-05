@@ -1,4 +1,4 @@
-# Runtime: 52 ms
+# Runtime: 60 ms
 # Memory: 26 MB
 
 class Solution:
@@ -11,7 +11,10 @@ class Solution:
         for i in range(n):
             for j in graph[i]:
                 adj_list[j].append(i)
-                indegree[i]+=1
+    
+        for i in range(n):
+            for j in adj_list[i]:
+                indegree[j]+=1
 
         que=deque()
         for i in range(n):

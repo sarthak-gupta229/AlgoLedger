@@ -6,9 +6,9 @@
 
 | Field | Value |
 | --- | --- |
-| Runtime | 52 ms |
+| Runtime | 60 ms |
 | Memory | 26 MB |
-| Submission Date | 2026-12-05T20:54:44.283Z |
+| Submission Date | 2026-12-05T20:59:15.333Z |
 | Platform | leetcode |
 
 ## Problem Statement
@@ -77,7 +77,10 @@ class Solution:
         for i in range(n):
             for j in graph[i]:
                 adj_list[j].append(i)
-                indegree[i]+=1
+    
+        for i in range(n):
+            for j in adj_list[i]:
+                indegree[j]+=1
 
         que=deque()
         for i in range(n):

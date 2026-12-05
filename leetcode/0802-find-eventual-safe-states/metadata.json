@@ -15,11 +15,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "52 ms",
+  "runtime": "60 ms",
   "memory": "26 MB",
-  "submissionId": "2210336753",
-  "acceptedAt": "2026-12-05T20:54:44.283Z",
-  "updatedAt": "2026-12-05T20:54:45.474Z",
+  "submissionId": "2210338050",
+  "acceptedAt": "2026-12-05T20:59:15.333Z",
+  "updatedAt": "2026-12-05T20:59:16.312Z",
   "url": "https://leetcode.com/problems/find-eventual-safe-states/",
-  "version": 1
+  "version": 2
 }
