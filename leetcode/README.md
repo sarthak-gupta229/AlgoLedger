@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**40** problems solved — 6 Easy · 31 Medium · 3 Hard
+**41** problems solved — 6 Easy · 32 Medium · 3 Hard
 
 ## Contents
 
@@ -47,6 +47,7 @@
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium | Array, Dynamic Programming, Matrix |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium | Array, Two Pointers, Greedy, Sorting |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | Array, Breadth-First Search, Matrix |
+| 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | Array, Breadth-First Search, Matrix |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | String, Dynamic Programming |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium | Hash Table, String, Greedy, Counting |
@@ -68,7 +69,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (31)
+### Medium (32)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -99,6 +100,7 @@
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Array, Dynamic Programming, Matrix |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Array, Two Pointers, Greedy, Sorting |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Array, Breadth-First Search, Matrix |
+| 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Array, Breadth-First Search, Matrix |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | String, Dynamic Programming, Longest Common Subsequence |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Hash Table, String, Greedy, Counting |
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Database |
@@ -115,7 +117,7 @@
 ## By Topic
 
 <details>
-<summary>Array (25)</summary>
+<summary>Array (26)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -142,6 +144,7 @@
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
+| 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
 | 2498 | [Frog Jump II](2498-frog-jump-ii/README.md) | Medium |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Easy |
 
@@ -186,7 +189,7 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (4)</summary>
+<summary>Breadth-First Search (5)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -194,6 +197,7 @@
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
+| 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
 
 </details>
 
@@ -389,7 +393,7 @@
 </details>
 
 <details>
-<summary>Matrix (4)</summary>
+<summary>Matrix (5)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -397,6 +401,7 @@
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
+| 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
 
 </details>
 
@@ -517,7 +522,7 @@
 </details>
 
 <details>
-<summary>python3 (38)</summary>
+<summary>python3 (39)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -554,6 +559,7 @@
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
+| 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium |
@@ -566,6 +572,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | 2026-12-06 |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium | 2026-12-05 |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium | 2026-12-05 |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium | 2026-12-05 |
@@ -580,4 +587,3 @@
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | 2026-12-02 |
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium | 2026-12-01 |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium | 2026-12-01 |
-| 0120 | [Triangle](0120-triangle/README.md) | Medium | 2026-12-01 |

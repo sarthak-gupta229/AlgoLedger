@@ -37,7 +37,8 @@
     "leetcode/0994-rotting-oranges",
     "leetcode/0207-course-schedule",
     "leetcode/0210-course-schedule-ii",
-    "leetcode/0802-find-eventual-safe-states"
+    "leetcode/0802-find-eventual-safe-states",
+    "leetcode/1091-shortest-path-in-binary-matrix"
   ],
   "postgresql": [
     "leetcode/1731-the-number-of-employees-which-report-to-each-employee",
