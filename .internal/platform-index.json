@@ -40,6 +40,7 @@
     "leetcode/0207-course-schedule",
     "leetcode/0210-course-schedule-ii",
     "leetcode/0802-find-eventual-safe-states",
-    "leetcode/1091-shortest-path-in-binary-matrix"
+    "leetcode/1091-shortest-path-in-binary-matrix",
+    "leetcode/1631-path-with-minimum-effort"
   ]
 }

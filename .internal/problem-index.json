@@ -570,5 +570,24 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-06T18:57:11.730Z"
+  },
+  {
+    "folderId": "leetcode/1631-path-with-minimum-effort",
+    "frontendId": "1631",
+    "title": "Path With Minimum Effort",
+    "slug": "path-with-minimum-effort",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Binary Search",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Union-Find",
+      "Heap (Priority Queue)",
+      "Matrix",
+      "Dijkstra's Algorithm"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-06T19:25:56.957Z"
   }
 ]

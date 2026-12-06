@@ -1,0 +1,27 @@
+{
+  "platform": "leetcode",
+  "problemId": "1753",
+  "frontendId": "1631",
+  "title": "Path With Minimum Effort",
+  "slug": "path-with-minimum-effort",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Binary Search",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Heap (Priority Queue)",
+    "Matrix",
+    "Dijkstra's Algorithm"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "277 ms",
+  "memory": "20.8 MB",
+  "submissionId": "2211015672",
+  "acceptedAt": "2026-12-06T19:25:56.957Z",
+  "updatedAt": "2026-12-06T19:25:57.863Z",
+  "url": "https://leetcode.com/problems/path-with-minimum-effort/",
+  "version": 1
+}

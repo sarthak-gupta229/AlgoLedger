@@ -58,7 +58,8 @@
     "leetcode/0123-best-time-to-buy-and-sell-stock-iii",
     "leetcode/0188-best-time-to-buy-and-sell-stock-iv",
     "leetcode/0994-rotting-oranges",
-    "leetcode/1091-shortest-path-in-binary-matrix"
+    "leetcode/1091-shortest-path-in-binary-matrix",
+    "leetcode/1631-path-with-minimum-effort"
   ],
   "Divide and Conquer": [
     "leetcode/0215-kth-largest-element-in-an-array"
@@ -71,7 +72,8 @@
     "leetcode/0948-bag-of-tokens"
   ],
   "Heap (Priority Queue)": [
-    "leetcode/0215-kth-largest-element-in-an-array"
+    "leetcode/0215-kth-largest-element-in-an-array",
+    "leetcode/1631-path-with-minimum-effort"
   ],
   "Quickselect": [
     "leetcode/0215-kth-largest-element-in-an-array"
@@ -110,7 +112,8 @@
     "leetcode/0669-trim-a-binary-search-tree",
     "leetcode/0207-course-schedule",
     "leetcode/0210-course-schedule-ii",
-    "leetcode/0802-find-eventual-safe-states"
+    "leetcode/0802-find-eventual-safe-states",
+    "leetcode/1631-path-with-minimum-effort"
   ],
   "Binary Search Tree": [
     "leetcode/0669-trim-a-binary-search-tree"
@@ -146,11 +149,13 @@
     "leetcode/0064-minimum-path-sum",
     "leetcode/0931-minimum-falling-path-sum",
     "leetcode/0994-rotting-oranges",
-    "leetcode/1091-shortest-path-in-binary-matrix"
+    "leetcode/1091-shortest-path-in-binary-matrix",
+    "leetcode/1631-path-with-minimum-effort"
   ],
   "Binary Search": [
     "leetcode/0300-longest-increasing-subsequence",
-    "leetcode/2498-frog-jump-ii"
+    "leetcode/2498-frog-jump-ii",
+    "leetcode/1631-path-with-minimum-effort"
   ],
   "Longest Increasing Subsequence": [
     "leetcode/0300-longest-increasing-subsequence"
@@ -167,7 +172,8 @@
     "leetcode/0207-course-schedule",
     "leetcode/0210-course-schedule-ii",
     "leetcode/0802-find-eventual-safe-states",
-    "leetcode/1091-shortest-path-in-binary-matrix"
+    "leetcode/1091-shortest-path-in-binary-matrix",
+    "leetcode/1631-path-with-minimum-effort"
   ],
   "Graph Theory": [
     "leetcode/0207-course-schedule",
@@ -187,5 +193,11 @@
   ],
   "Tarjan's SCC Algorithm": [
     "leetcode/0802-find-eventual-safe-states"
+  ],
+  "Union-Find": [
+    "leetcode/1631-path-with-minimum-effort"
+  ],
+  "Dijkstra's Algorithm": [
+    "leetcode/1631-path-with-minimum-effort"
   ]
 }
