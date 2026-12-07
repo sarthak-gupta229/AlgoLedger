@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "1558",
+  "frontendId": "1462",
+  "title": "Course Schedule IV",
+  "slug": "course-schedule-iv",
+  "difficulty": "Medium",
+  "topics": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Topological Sort"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "1 ms",
+  "memory": "19.3 MB",
+  "submissionId": "2211427815",
+  "acceptedAt": "2026-12-07T10:40:26.622Z",
+  "updatedAt": "2026-12-07T10:40:27.769Z",
+  "url": "https://leetcode.com/problems/course-schedule-iv/",
+  "version": 1
+}

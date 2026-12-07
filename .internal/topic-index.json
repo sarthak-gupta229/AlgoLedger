@@ -115,7 +115,8 @@
     "leetcode/0210-course-schedule-ii",
     "leetcode/0802-find-eventual-safe-states",
     "leetcode/1631-path-with-minimum-effort",
-    "leetcode/0733-flood-fill"
+    "leetcode/0733-flood-fill",
+    "leetcode/1462-course-schedule-iv"
   ],
   "Binary Search Tree": [
     "leetcode/0669-trim-a-binary-search-tree"
@@ -177,17 +178,20 @@
     "leetcode/0802-find-eventual-safe-states",
     "leetcode/1091-shortest-path-in-binary-matrix",
     "leetcode/1631-path-with-minimum-effort",
-    "leetcode/0733-flood-fill"
+    "leetcode/0733-flood-fill",
+    "leetcode/1462-course-schedule-iv"
   ],
   "Graph Theory": [
     "leetcode/0207-course-schedule",
     "leetcode/0210-course-schedule-ii",
-    "leetcode/0802-find-eventual-safe-states"
+    "leetcode/0802-find-eventual-safe-states",
+    "leetcode/1462-course-schedule-iv"
   ],
   "Topological Sort": [
     "leetcode/0207-course-schedule",
     "leetcode/0210-course-schedule-ii",
-    "leetcode/0802-find-eventual-safe-states"
+    "leetcode/0802-find-eventual-safe-states",
+    "leetcode/1462-course-schedule-iv"
   ],
   "Directed Acyclic Graph": [
     "leetcode/0207-course-schedule"

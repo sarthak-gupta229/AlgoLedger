@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**43** problems solved — 7 Easy · 33 Medium · 3 Hard
+**44** problems solved — 7 Easy · 34 Medium · 3 Hard
 
 ## Contents
 
@@ -52,6 +52,7 @@
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | String, Dynamic Programming |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium | Hash Table, String, Greedy, Counting |
+| 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Medium | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort |
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium | Array, Binary Search, Depth-First Search, Breadth-First Search, Union-Find, Heap (Priority Queue), Matrix, Dijkstra's Algorithm |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy | Database |
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium | Database |
@@ -72,7 +73,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (33)
+### Medium (34)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -106,6 +107,7 @@
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Array, Breadth-First Search, Matrix |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | String, Dynamic Programming, Longest Common Subsequence |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Hash Table, String, Greedy, Counting |
+| 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort |
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Array, Binary Search, Depth-First Search, Breadth-First Search, Union-Find, Heap (Priority Queue), Matrix, Dijkstra's Algorithm |
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Database |
 | 2498 | [Frog Jump II](2498-frog-jump-ii/README.md) | Array, Binary Search, Greedy |
@@ -196,7 +198,7 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (7)</summary>
+<summary>Breadth-First Search (8)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -206,6 +208,7 @@
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
+| 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Medium |
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 
 </details>
@@ -248,7 +251,7 @@
 </details>
 
 <details>
-<summary>Depth-First Search (6)</summary>
+<summary>Depth-First Search (7)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -257,6 +260,7 @@
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
+| 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Medium |
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 
 </details>
@@ -319,13 +323,14 @@
 </details>
 
 <details>
-<summary>Graph Theory (3)</summary>
+<summary>Graph Theory (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
+| 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Medium |
 
 </details>
 
@@ -503,13 +508,14 @@
 </details>
 
 <details>
-<summary>Topological Sort (3)</summary>
+<summary>Topological Sort (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
+| 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Medium |
 
 </details>
 
@@ -554,7 +560,7 @@
 </details>
 
 <details>
-<summary>python3 (41)</summary>
+<summary>python3 (42)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -596,6 +602,7 @@
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium |
+| 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Medium |
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 | 2498 | [Frog Jump II](2498-frog-jump-ii/README.md) | Medium |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Easy |
@@ -606,6 +613,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Medium | 2026-12-07 |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy | 2026-12-07 |
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium | 2026-12-06 |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | 2026-12-06 |
@@ -620,4 +628,3 @@
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium | 2026-12-02 |
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | 2026-12-02 |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | 2026-12-02 |
-| 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | 2026-12-02 |

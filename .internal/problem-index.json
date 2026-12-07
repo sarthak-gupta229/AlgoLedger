@@ -604,5 +604,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-07T09:01:30.597Z"
+  },
+  {
+    "folderId": "leetcode/1462-course-schedule-iv",
+    "frontendId": "1462",
+    "title": "Course Schedule IV",
+    "slug": "course-schedule-iv",
+    "difficulty": "Medium",
+    "topics": [
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Graph Theory",
+      "Topological Sort"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-07T10:40:26.622Z"
   }
 ]
