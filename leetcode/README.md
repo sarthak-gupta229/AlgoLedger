@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**42** problems solved — 6 Easy · 33 Medium · 3 Hard
+**43** problems solved — 7 Easy · 33 Medium · 3 Hard
 
 ## Contents
 
@@ -42,6 +42,7 @@
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy | Array, Depth-First Search, Breadth-First Search, Matrix |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Kosaraju's Algorithm, Tarjan's SCC Algorithm |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy | Array, Greedy |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium | Array, Dynamic Programming, Matrix |
@@ -59,13 +60,14 @@
 
 ## By Difficulty
 
-### Easy (6)
+### Easy (7)
 
 | # | Title | Topics |
 | --- | --- | --- |
 | 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Math, Dynamic Programming, Memoization |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Array, Dynamic Programming |
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Array, Two Pointers, Greedy, Sorting, Quicksort |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Array, Depth-First Search, Breadth-First Search, Matrix |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Array, Greedy |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
@@ -119,7 +121,7 @@
 ## By Topic
 
 <details>
-<summary>Array (27)</summary>
+<summary>Array (28)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -142,6 +144,7 @@
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium |
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
@@ -193,12 +196,13 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (6)</summary>
+<summary>Breadth-First Search (7)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
@@ -244,13 +248,14 @@
 </details>
 
 <details>
-<summary>Depth-First Search (5)</summary>
+<summary>Depth-First Search (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 
@@ -409,12 +414,13 @@
 </details>
 
 <details>
-<summary>Matrix (6)</summary>
+<summary>Matrix (7)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
@@ -548,7 +554,7 @@
 </details>
 
 <details>
-<summary>python3 (40)</summary>
+<summary>python3 (41)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -580,6 +586,7 @@
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
@@ -599,6 +606,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy | 2026-12-07 |
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium | 2026-12-06 |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | 2026-12-06 |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium | 2026-12-05 |
@@ -613,4 +621,3 @@
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | 2026-12-02 |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | 2026-12-02 |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | 2026-12-02 |
-| 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium | 2026-12-01 |
