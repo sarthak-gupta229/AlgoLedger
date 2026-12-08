@@ -652,6 +652,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy | 2026-12-08 |
 | 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Medium | 2026-12-08 |
 | 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium | 2026-12-08 |
 | 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Medium | 2026-12-07 |
@@ -666,4 +667,3 @@
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | 2026-12-02 |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | 2026-12-02 |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | 2026-12-02 |
-| 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium | 2026-12-02 |

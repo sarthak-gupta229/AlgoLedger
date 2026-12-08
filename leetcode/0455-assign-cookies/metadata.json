@@ -14,11 +14,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "20 ms",
-  "memory": "21.6 MB",
-  "submissionId": "2184011441",
-  "acceptedAt": "2026-10-28T15:11:00.666Z",
-  "updatedAt": "2026-10-28T15:11:01.609Z",
+  "runtime": "22 ms",
+  "memory": "21.8 MB",
+  "submissionId": "2212526080",
+  "acceptedAt": "2026-12-08T16:46:03.578Z",
+  "updatedAt": "2026-12-08T16:46:04.765Z",
   "url": "https://leetcode.com/problems/assign-cookies/",
-  "version": 2
+  "version": 3
 }

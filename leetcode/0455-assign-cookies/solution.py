@@ -1,18 +1,23 @@
-# Runtime: 20 ms
-# Memory: 21.6 MB
+# Runtime: 22 ms
+# Memory: 21.8 MB
 
 class Solution:
     def findContentChildren(self, g: list[int], s: list[int]) -> int:
-        n=len(g)
-        m=len(s)
+        n = len(g)
+        m = len(s)
+        c = 0
         g.sort()
         s.sort()
-        l,r=0,0
-        c=0
-        while l<n and  r<m:
-            if g[l]<=s[r]:
-                l+=1
-                c+=1
-            r+=1
+        l = 0
+        r = 0
+
+        while l < m and r < n:
+            if s[l] >= g[r]:
+                c += 1
+                l += 1
+                r += 1
+            else:
+                l += 1
+
         return c
         
