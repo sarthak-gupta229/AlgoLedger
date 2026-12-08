@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**46** problems solved — 7 Easy · 36 Medium · 3 Hard
+**47** problems solved — 7 Easy · 37 Medium · 3 Hard
 
 ## Contents
 
@@ -29,6 +29,7 @@
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Array, Dynamic Programming |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | Array, Dynamic Programming, Greedy |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Array, Dynamic Programming |
+| 0134 | [Gas Station](0134-gas-station/README.md) | Medium | Array, Greedy |
 | 0188 | [Best Time to Buy and Sell Stock IV](0188-best-time-to-buy-and-sell-stock-iv/README.md) | Hard | Array, Dynamic Programming |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | Array, Dynamic Programming |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph |
@@ -75,7 +76,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (36)
+### Medium (37)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -91,6 +92,7 @@
 | 0093 | [Restore IP Addresses](0093-restore-ip-addresses/README.md) | String, Backtracking |
 | 0120 | [Triangle](0120-triangle/README.md) | Array, Dynamic Programming |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Array, Dynamic Programming, Greedy |
+| 0134 | [Gas Station](0134-gas-station/README.md) | Array, Greedy |
 | 0198 | [House Robber](0198-house-robber/README.md) | Array, Dynamic Programming |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort |
@@ -136,7 +138,7 @@
 </details>
 
 <details>
-<summary>Array (30)</summary>
+<summary>Array (31)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -151,6 +153,7 @@
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
+| 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0188 | [Best Time to Buy and Sell Stock IV](0188-best-time-to-buy-and-sell-stock-iv/README.md) | Hard |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
@@ -361,13 +364,14 @@
 </details>
 
 <details>
-<summary>Greedy (9)</summary>
+<summary>Greedy (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0045 | [Jump Game II](0045-jump-game-ii/README.md) | Medium |
 | 0055 | [Jump Game](0055-jump-game/README.md) | Medium |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
+| 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium |
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy |
@@ -597,7 +601,7 @@
 </details>
 
 <details>
-<summary>python3 (44)</summary>
+<summary>python3 (45)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -616,6 +620,7 @@
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
+| 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0188 | [Best Time to Buy and Sell Stock IV](0188-best-time-to-buy-and-sell-stock-iv/README.md) | Hard |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium |
@@ -652,6 +657,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0134 | [Gas Station](0134-gas-station/README.md) | Medium | 2026-12-08 |
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy | 2026-12-08 |
 | 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Medium | 2026-12-08 |
 | 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium | 2026-12-08 |
@@ -666,4 +672,3 @@
 | 0188 | [Best Time to Buy and Sell Stock IV](0188-best-time-to-buy-and-sell-stock-iv/README.md) | Hard | 2026-12-02 |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | 2026-12-02 |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | 2026-12-02 |
-| 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | 2026-12-02 |

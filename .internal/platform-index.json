@@ -45,6 +45,7 @@
     "leetcode/0733-flood-fill",
     "leetcode/1462-course-schedule-iv",
     "leetcode/0673-number-of-longest-increasing-subsequence",
-    "leetcode/0416-partition-equal-subset-sum"
+    "leetcode/0416-partition-equal-subset-sum",
+    "leetcode/0134-gas-station"
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "platform": "leetcode",
+  "problemId": "134",
+  "frontendId": "134",
+  "title": "Gas Station",
+  "slug": "gas-station",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Greedy"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "20 ms",
+  "memory": "25.8 MB",
+  "submissionId": "2212621967",
+  "acceptedAt": "2026-12-08T18:36:44.560Z",
+  "updatedAt": "2026-12-08T18:36:45.487Z",
+  "url": "https://leetcode.com/problems/gas-station/",
+  "version": 1
+}
