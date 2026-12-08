@@ -31,7 +31,8 @@
     "leetcode/0122-best-time-to-buy-and-sell-stock-ii",
     "leetcode/0123-best-time-to-buy-and-sell-stock-iii",
     "leetcode/0188-best-time-to-buy-and-sell-stock-iv",
-    "leetcode/0673-number-of-longest-increasing-subsequence"
+    "leetcode/0673-number-of-longest-increasing-subsequence",
+    "leetcode/0416-partition-equal-subset-sum"
   ],
   "Array": [
     "leetcode/0215-kth-largest-element-in-an-array",
@@ -62,7 +63,8 @@
     "leetcode/1091-shortest-path-in-binary-matrix",
     "leetcode/1631-path-with-minimum-effort",
     "leetcode/0733-flood-fill",
-    "leetcode/0673-number-of-longest-increasing-subsequence"
+    "leetcode/0673-number-of-longest-increasing-subsequence",
+    "leetcode/0416-partition-equal-subset-sum"
   ],
   "Divide and Conquer": [
     "leetcode/0215-kth-largest-element-in-an-array"
@@ -141,7 +143,8 @@
     "leetcode/3432-count-partitions-with-even-sum-difference"
   ],
   "Knapsack Problem": [
-    "leetcode/0518-coin-change-ii"
+    "leetcode/0518-coin-change-ii",
+    "leetcode/0416-partition-equal-subset-sum"
   ],
   "Complete Knapsack": [
     "leetcode/0518-coin-change-ii"
@@ -216,5 +219,8 @@
   ],
   "Segment Tree": [
     "leetcode/0673-number-of-longest-increasing-subsequence"
+  ],
+  "0-1 Knapsack": [
+    "leetcode/0416-partition-equal-subset-sum"
   ]
 }

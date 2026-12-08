@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**45** problems solved — 7 Easy · 35 Medium · 3 Hard
+**46** problems solved — 7 Easy · 36 Medium · 3 Hard
 
 ## Contents
 
@@ -36,6 +36,7 @@
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium | Array, Dynamic Programming |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence |
+| 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Medium | Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium | Array, Dynamic Programming, Greedy, Sorting |
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy | Array, Two Pointers, Greedy, Sorting, Quicksort |
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | String, Dynamic Programming |
@@ -74,7 +75,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (35)
+### Medium (36)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -96,6 +97,7 @@
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Array, Dynamic Programming |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence |
+| 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Array, Dynamic Programming, Greedy, Sorting |
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | String, Dynamic Programming |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
@@ -125,7 +127,16 @@
 ## By Topic
 
 <details>
-<summary>Array (29)</summary>
+<summary>0-1 Knapsack (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Medium |
+
+</details>
+
+<details>
+<summary>Array (30)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -145,6 +156,7 @@
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
+| 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Medium |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium |
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
@@ -305,7 +317,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (23)</summary>
+<summary>Dynamic Programming (24)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -324,6 +336,7 @@
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
+| 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Medium |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium |
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
@@ -384,10 +397,11 @@
 </details>
 
 <details>
-<summary>Knapsack Problem (1)</summary>
+<summary>Knapsack Problem (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 
 </details>
@@ -583,7 +597,7 @@
 </details>
 
 <details>
-<summary>python3 (43)</summary>
+<summary>python3 (44)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -609,6 +623,7 @@
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
+| 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Medium |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium |
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy |
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium |
@@ -637,6 +652,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Medium | 2026-12-08 |
 | 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium | 2026-12-08 |
 | 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Medium | 2026-12-07 |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy | 2026-12-07 |
@@ -651,4 +667,3 @@
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | 2026-12-02 |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | 2026-12-02 |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium | 2026-12-02 |
-| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | 2026-12-02 |

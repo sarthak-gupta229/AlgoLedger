@@ -635,5 +635,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-08T11:50:19.970Z"
+  },
+  {
+    "folderId": "leetcode/0416-partition-equal-subset-sum",
+    "frontendId": "416",
+    "title": "Partition Equal Subset Sum",
+    "slug": "partition-equal-subset-sum",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Dynamic Programming",
+      "Knapsack Problem",
+      "0-1 Knapsack"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-08T15:12:38.919Z"
   }
 ]
