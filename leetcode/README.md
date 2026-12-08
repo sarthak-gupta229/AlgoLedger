@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**44** problems solved — 7 Easy · 34 Medium · 3 Hard
+**45** problems solved — 7 Easy · 35 Medium · 3 Hard
 
 ## Contents
 
@@ -42,6 +42,7 @@
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium | Array, Dynamic Programming, Binary Indexed Tree, Segment Tree, Longest Increasing Subsequence |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy | Array, Depth-First Search, Breadth-First Search, Matrix |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Kosaraju's Algorithm, Tarjan's SCC Algorithm |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy | Array, Greedy |
@@ -73,7 +74,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (34)
+### Medium (35)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -100,6 +101,7 @@
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | String, Dynamic Programming, Longest Common Subsequence |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Array, Dynamic Programming, Binary Indexed Tree, Segment Tree, Longest Increasing Subsequence |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Kosaraju's Algorithm, Tarjan's SCC Algorithm |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Array, Dynamic Programming, Matrix |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Array, Two Pointers, Greedy, Sorting |
@@ -123,7 +125,7 @@
 ## By Topic
 
 <details>
-<summary>Array (28)</summary>
+<summary>Array (29)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -146,6 +148,7 @@
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Medium |
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
@@ -165,6 +168,15 @@
 | --- | --- | --- |
 | 0039 | [Combination Sum](0039-combination-sum/README.md) | Medium |
 | 0093 | [Restore IP Addresses](0093-restore-ip-addresses/README.md) | Medium |
+
+</details>
+
+<details>
+<summary>Binary Indexed Tree (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium |
 
 </details>
 
@@ -293,7 +305,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (22)</summary>
+<summary>Dynamic Programming (23)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -316,6 +328,7 @@
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium |
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard |
@@ -399,11 +412,12 @@
 </details>
 
 <details>
-<summary>Longest Increasing Subsequence (1)</summary>
+<summary>Longest Increasing Subsequence (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium |
 
 </details>
 
@@ -467,6 +481,15 @@
 | --- | --- | --- |
 | 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium |
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy |
+
+</details>
+
+<details>
+<summary>Segment Tree (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium |
 
 </details>
 
@@ -560,7 +583,7 @@
 </details>
 
 <details>
-<summary>python3 (42)</summary>
+<summary>python3 (43)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -592,6 +615,7 @@
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Easy |
@@ -613,6 +637,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium | 2026-12-08 |
 | 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Medium | 2026-12-07 |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy | 2026-12-07 |
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium | 2026-12-06 |
@@ -627,4 +652,3 @@
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | 2026-12-02 |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium | 2026-12-02 |
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | 2026-12-02 |
-| 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | 2026-12-02 |

@@ -619,5 +619,21 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-07T10:40:26.622Z"
+  },
+  {
+    "folderId": "leetcode/0673-number-of-longest-increasing-subsequence",
+    "frontendId": "673",
+    "title": "Number of Longest Increasing Subsequence",
+    "slug": "number-of-longest-increasing-subsequence",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Dynamic Programming",
+      "Binary Indexed Tree",
+      "Segment Tree",
+      "Longest Increasing Subsequence"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-08T11:50:19.970Z"
   }
 ]
