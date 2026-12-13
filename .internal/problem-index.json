@@ -663,5 +663,17 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-08T18:36:44.560Z"
+  },
+  {
+    "folderId": "leetcode/1211-queries-quality-and-percentage",
+    "frontendId": "1211",
+    "title": "Queries Quality and Percentage",
+    "slug": "queries-quality-and-percentage",
+    "difficulty": "Easy",
+    "topics": [
+      "Database"
+    ],
+    "language": "postgresql",
+    "acceptedAt": "2026-12-13T19:25:11.894Z"
   }
 ]

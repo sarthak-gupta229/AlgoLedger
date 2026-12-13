@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**47** problems solved — 7 Easy · 37 Medium · 3 Hard
+**48** problems solved — 8 Easy · 37 Medium · 3 Hard
 
 ## Contents
 
@@ -53,6 +53,7 @@
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | Array, Breadth-First Search, Matrix |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | Array, Breadth-First Search, Matrix |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
+| 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy | Database |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | String, Dynamic Programming |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium | Hash Table, String, Greedy, Counting |
 | 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Medium | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort |
@@ -64,7 +65,7 @@
 
 ## By Difficulty
 
-### Easy (7)
+### Easy (8)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -73,6 +74,7 @@
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Array, Two Pointers, Greedy, Sorting, Quicksort |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Array, Depth-First Search, Breadth-First Search, Matrix |
 | 0860 | [Lemonade Change](0860-lemonade-change/README.md) | Array, Greedy |
+| 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Database |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
@@ -268,10 +270,11 @@
 </details>
 
 <details>
-<summary>Database (2)</summary>
+<summary>Database (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy |
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium |
 
@@ -591,10 +594,11 @@
 ## By Language
 
 <details>
-<summary>postgresql (2)</summary>
+<summary>postgresql (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy |
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium |
 
@@ -657,6 +661,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy | 2026-12-13 |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium | 2026-12-08 |
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy | 2026-12-08 |
 | 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/README.md) | Medium | 2026-12-08 |
@@ -671,4 +676,3 @@
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-03 |
 | 0188 | [Best Time to Buy and Sell Stock IV](0188-best-time-to-buy-and-sell-stock-iv/README.md) | Hard | 2026-12-02 |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | 2026-12-02 |
-| 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | 2026-12-02 |
