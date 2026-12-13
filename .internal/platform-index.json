@@ -47,6 +47,7 @@
     "leetcode/0673-number-of-longest-increasing-subsequence",
     "leetcode/0416-partition-equal-subset-sum",
     "leetcode/0134-gas-station",
-    "leetcode/1211-queries-quality-and-percentage"
+    "leetcode/1211-queries-quality-and-percentage",
+    "leetcode/1141-user-activity-for-the-past-30-days-i"
   ]
 }

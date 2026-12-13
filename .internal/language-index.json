@@ -49,6 +49,7 @@
   "postgresql": [
     "leetcode/1731-the-number-of-employees-which-report-to-each-employee",
     "leetcode/1934-confirmation-rate",
-    "leetcode/1211-queries-quality-and-percentage"
+    "leetcode/1211-queries-quality-and-percentage",
+    "leetcode/1141-user-activity-for-the-past-30-days-i"
   ]
 }

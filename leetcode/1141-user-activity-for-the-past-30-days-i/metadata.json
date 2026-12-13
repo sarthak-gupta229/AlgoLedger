@@ -1,0 +1,20 @@
+{
+  "platform": "leetcode",
+  "problemId": "1245",
+  "frontendId": "1141",
+  "title": "User Activity for the Past 30 Days I",
+  "slug": "user-activity-for-the-past-30-days-i",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "companyTags": [],
+  "language": "postgresql",
+  "runtime": "382 ms",
+  "memory": "0B",
+  "submissionId": "2216405037",
+  "acceptedAt": "2026-12-13T19:35:02.451Z",
+  "updatedAt": "2026-12-13T19:35:03.408Z",
+  "url": "https://leetcode.com/problems/user-activity-for-the-past-30-days-i/",
+  "version": 1
+}
