@@ -112,7 +112,8 @@
     "leetcode/1731-the-number-of-employees-which-report-to-each-employee",
     "leetcode/1934-confirmation-rate",
     "leetcode/1211-queries-quality-and-percentage",
-    "leetcode/1141-user-activity-for-the-past-30-days-i"
+    "leetcode/1141-user-activity-for-the-past-30-days-i",
+    "leetcode/0570-managers-with-at-least-5-direct-reports"
   ],
   "Tree": [
     "leetcode/0669-trim-a-binary-search-tree"

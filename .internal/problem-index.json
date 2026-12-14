@@ -687,5 +687,17 @@
     ],
     "language": "postgresql",
     "acceptedAt": "2026-12-13T19:35:02.451Z"
+  },
+  {
+    "folderId": "leetcode/0570-managers-with-at-least-5-direct-reports",
+    "frontendId": "570",
+    "title": "Managers with at Least 5 Direct Reports",
+    "slug": "managers-with-at-least-5-direct-reports",
+    "difficulty": "Medium",
+    "topics": [
+      "Database"
+    ],
+    "language": "postgresql",
+    "acceptedAt": "2026-12-14T17:49:43.889Z"
   }
 ]

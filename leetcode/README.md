@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**49** problems solved — 9 Easy · 37 Medium · 3 Hard
+**50** problems solved — 9 Easy · 38 Medium · 3 Hard
 
 ## Contents
 
@@ -42,6 +42,7 @@
 | 0455 | [Assign Cookies](0455-assign-cookies/README.md) | Easy | Array, Two Pointers, Greedy, Sorting, Quicksort |
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | String, Dynamic Programming |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
+| 0570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium | Database |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Medium | Array, Dynamic Programming, Binary Indexed Tree, Segment Tree, Longest Increasing Subsequence |
@@ -80,7 +81,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (37)
+### Medium (38)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -107,6 +108,7 @@
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/README.md) | Array, Dynamic Programming, Greedy, Sorting |
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | String, Dynamic Programming |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
+| 0570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Database |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | String, Dynamic Programming, Longest Common Subsequence |
 | 0669 | [Trim a Binary Search Tree](0669-trim-a-binary-search-tree/README.md) | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/README.md) | Array, Dynamic Programming, Binary Indexed Tree, Segment Tree, Longest Increasing Subsequence |
@@ -272,10 +274,11 @@
 </details>
 
 <details>
-<summary>Database (4)</summary>
+<summary>Database (5)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/README.md) | Easy |
 | 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy |
@@ -597,10 +600,11 @@
 ## By Language
 
 <details>
-<summary>postgresql (4)</summary>
+<summary>postgresql (5)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/README.md) | Easy |
 | 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy |
@@ -665,6 +669,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium | 2026-12-14 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/README.md) | Easy | 2026-12-13 |
 | 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy | 2026-12-13 |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium | 2026-12-08 |
@@ -679,4 +684,3 @@
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium | 2026-12-05 |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium | 2026-12-05 |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-03 |
-| 0188 | [Best Time to Buy and Sell Stock IV](0188-best-time-to-buy-and-sell-stock-iv/README.md) | Hard | 2026-12-02 |
