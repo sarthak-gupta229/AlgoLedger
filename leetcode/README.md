@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**50** problems solved — 9 Easy · 38 Medium · 3 Hard
+**51** problems solved — 9 Easy · 39 Medium · 3 Hard
 
 ## Contents
 
@@ -14,6 +14,7 @@
 
 | # | Title | Difficulty | Topics |
 | --- | --- | --- | --- |
+| 0034 | [Find First and Last Position of Element in Sorted Array](0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | Array, Binary Search |
 | 0039 | [Combination Sum](0039-combination-sum/README.md) | Medium | Array, Backtracking |
 | 0045 | [Jump Game II](0045-jump-game-ii/README.md) | Medium | Array, Dynamic Programming, Greedy |
 | 0055 | [Jump Game](0055-jump-game/README.md) | Medium | Array, Dynamic Programming, Greedy |
@@ -81,10 +82,11 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (38)
+### Medium (39)
 
 | # | Title | Topics |
 | --- | --- | --- |
+| 0034 | [Find First and Last Position of Element in Sorted Array](0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Array, Binary Search |
 | 0039 | [Combination Sum](0039-combination-sum/README.md) | Array, Backtracking |
 | 0045 | [Jump Game II](0045-jump-game-ii/README.md) | Array, Dynamic Programming, Greedy |
 | 0055 | [Jump Game](0055-jump-game/README.md) | Array, Dynamic Programming, Greedy |
@@ -144,10 +146,11 @@
 </details>
 
 <details>
-<summary>Array (31)</summary>
+<summary>Array (32)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0034 | [Find First and Last Position of Element in Sorted Array](0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium |
 | 0039 | [Combination Sum](0039-combination-sum/README.md) | Medium |
 | 0045 | [Jump Game II](0045-jump-game-ii/README.md) | Medium |
 | 0055 | [Jump Game](0055-jump-game/README.md) | Medium |
@@ -202,10 +205,11 @@
 </details>
 
 <details>
-<summary>Binary Search (3)</summary>
+<summary>Binary Search (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0034 | [Find First and Last Position of Element in Sorted Array](0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 | 2498 | [Frog Jump II](2498-frog-jump-ii/README.md) | Medium |
@@ -613,10 +617,11 @@
 </details>
 
 <details>
-<summary>python3 (45)</summary>
+<summary>python3 (46)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0034 | [Find First and Last Position of Element in Sorted Array](0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium |
 | 0039 | [Combination Sum](0039-combination-sum/README.md) | Medium |
 | 0045 | [Jump Game II](0045-jump-game-ii/README.md) | Medium |
 | 0055 | [Jump Game](0055-jump-game/README.md) | Medium |
@@ -669,6 +674,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0034 | [Find First and Last Position of Element in Sorted Array](0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | 2026-12-25 |
 | 0570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium | 2026-12-14 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/README.md) | Easy | 2026-12-13 |
 | 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy | 2026-12-13 |
@@ -683,4 +689,3 @@
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium | 2026-12-05 |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium | 2026-12-05 |
 | 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium | 2026-12-05 |
-| 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-03 |

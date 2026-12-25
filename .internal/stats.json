@@ -1,13 +1,13 @@
 {
-  "totalSolved": 50,
+  "totalSolved": 51,
   "byDifficulty": {
     "Easy": 9,
-    "Medium": 38,
+    "Medium": 39,
     "Hard": 3
   },
-  "currentStreak": 2,
+  "currentStreak": 1,
   "longestStreak": 5,
-  "lastSolvedDate": "2026-12-14",
+  "lastSolvedDate": "2026-12-25",
   "activityByDate": {
     "2026-10-20": 4,
     "2026-10-22": 2,
@@ -34,6 +34,7 @@
     "2026-12-07": 2,
     "2026-12-08": 4,
     "2026-12-13": 2,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-25": 1
   }
 }

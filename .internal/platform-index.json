@@ -49,6 +49,7 @@
     "leetcode/0134-gas-station",
     "leetcode/1211-queries-quality-and-percentage",
     "leetcode/1141-user-activity-for-the-past-30-days-i",
-    "leetcode/0570-managers-with-at-least-5-direct-reports"
+    "leetcode/0570-managers-with-at-least-5-direct-reports",
+    "leetcode/0034-find-first-and-last-position-of-element-in-sorted-array"
   ]
 }

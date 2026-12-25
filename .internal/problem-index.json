@@ -699,5 +699,18 @@
     ],
     "language": "postgresql",
     "acceptedAt": "2026-12-14T17:49:43.889Z"
+  },
+  {
+    "folderId": "leetcode/0034-find-first-and-last-position-of-element-in-sorted-array",
+    "frontendId": "34",
+    "title": "Find First and Last Position of Element in Sorted Array",
+    "slug": "find-first-and-last-position-of-element-in-sorted-array",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Binary Search"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-25T18:01:52.737Z"
   }
 ]

@@ -1,0 +1,21 @@
+{
+  "platform": "leetcode",
+  "problemId": "34",
+  "frontendId": "34",
+  "title": "Find First and Last Position of Element in Sorted Array",
+  "slug": "find-first-and-last-position-of-element-in-sorted-array",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Binary Search"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "0 ms",
+  "memory": "20.6 MB",
+  "submissionId": "2224739887",
+  "acceptedAt": "2026-12-25T18:01:52.737Z",
+  "updatedAt": "2026-12-25T18:01:53.722Z",
+  "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+  "version": 1
+}
