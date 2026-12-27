@@ -1,0 +1,20 @@
+{
+  "platform": "leetcode",
+  "problemId": "1155",
+  "frontendId": "1070",
+  "title": "Product Sales Analysis III",
+  "slug": "product-sales-analysis-iii",
+  "difficulty": "Medium",
+  "topics": [
+    "Database"
+  ],
+  "companyTags": [],
+  "language": "postgresql",
+  "runtime": "773 ms",
+  "memory": "0B",
+  "submissionId": "2226024754",
+  "acceptedAt": "2026-12-27T15:26:11.914Z",
+  "updatedAt": "2026-12-27T15:26:12.830Z",
+  "url": "https://leetcode.com/problems/product-sales-analysis-iii/",
+  "version": 1
+}

@@ -52,6 +52,7 @@
     "leetcode/1934-confirmation-rate",
     "leetcode/1211-queries-quality-and-percentage",
     "leetcode/1141-user-activity-for-the-past-30-days-i",
-    "leetcode/0570-managers-with-at-least-5-direct-reports"
+    "leetcode/0570-managers-with-at-least-5-direct-reports",
+    "leetcode/1070-product-sales-analysis-iii"
   ]
 }

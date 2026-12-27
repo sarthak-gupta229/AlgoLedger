@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**51** problems solved — 9 Easy · 39 Medium · 3 Hard
+**52** problems solved — 9 Easy · 40 Medium · 3 Hard
 
 ## Contents
 
@@ -53,6 +53,7 @@
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Medium | Array, Dynamic Programming, Matrix |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium | Array, Two Pointers, Greedy, Sorting |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | Array, Breadth-First Search, Matrix |
+| 1070 | [Product Sales Analysis III](1070-product-sales-analysis-iii/README.md) | Medium | Database |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | Array, Breadth-First Search, Matrix |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/README.md) | Easy | Database |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
@@ -82,7 +83,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (39)
+### Medium (40)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -118,6 +119,7 @@
 | 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/README.md) | Array, Dynamic Programming, Matrix |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Array, Two Pointers, Greedy, Sorting |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Array, Breadth-First Search, Matrix |
+| 1070 | [Product Sales Analysis III](1070-product-sales-analysis-iii/README.md) | Database |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Array, Breadth-First Search, Matrix |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | String, Dynamic Programming, Longest Common Subsequence |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Hash Table, String, Greedy, Counting |
@@ -278,11 +280,12 @@
 </details>
 
 <details>
-<summary>Database (5)</summary>
+<summary>Database (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium |
+| 1070 | [Product Sales Analysis III](1070-product-sales-analysis-iii/README.md) | Medium |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/README.md) | Easy |
 | 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy |
@@ -604,11 +607,12 @@
 ## By Language
 
 <details>
-<summary>postgresql (5)</summary>
+<summary>postgresql (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium |
+| 1070 | [Product Sales Analysis III](1070-product-sales-analysis-iii/README.md) | Medium |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/README.md) | Easy |
 | 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy |
@@ -674,6 +678,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1070 | [Product Sales Analysis III](1070-product-sales-analysis-iii/README.md) | Medium | 2026-12-27 |
 | 0034 | [Find First and Last Position of Element in Sorted Array](0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | 2026-12-25 |
 | 0570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium | 2026-12-14 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/README.md) | Easy | 2026-12-13 |
@@ -688,4 +693,3 @@
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | 2026-12-06 |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium | 2026-12-05 |
 | 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium | 2026-12-05 |
-| 0207 | [Course Schedule](0207-course-schedule/README.md) | Medium | 2026-12-05 |

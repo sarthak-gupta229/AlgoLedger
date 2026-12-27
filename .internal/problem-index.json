@@ -712,5 +712,17 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-25T18:01:52.737Z"
+  },
+  {
+    "folderId": "leetcode/1070-product-sales-analysis-iii",
+    "frontendId": "1070",
+    "title": "Product Sales Analysis III",
+    "slug": "product-sales-analysis-iii",
+    "difficulty": "Medium",
+    "topics": [
+      "Database"
+    ],
+    "language": "postgresql",
+    "acceptedAt": "2026-12-27T15:26:11.914Z"
   }
 ]
