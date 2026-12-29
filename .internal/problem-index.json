@@ -724,5 +724,17 @@
     ],
     "language": "postgresql",
     "acceptedAt": "2026-12-27T15:26:11.914Z"
+  },
+  {
+    "folderId": "leetcode/1193-monthly-transactions-i",
+    "frontendId": "1193",
+    "title": "Monthly Transactions I",
+    "slug": "monthly-transactions-i",
+    "difficulty": "Medium",
+    "topics": [
+      "Database"
+    ],
+    "language": "postgresql",
+    "acceptedAt": "2026-12-29T18:33:19.531Z"
   }
 ]

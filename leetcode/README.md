@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**52** problems solved — 9 Easy · 40 Medium · 3 Hard
+**53** problems solved — 9 Easy · 41 Medium · 3 Hard
 
 ## Contents
 
@@ -57,6 +57,7 @@
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | Array, Breadth-First Search, Matrix |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/README.md) | Easy | Database |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
+| 1193 | [Monthly Transactions I](1193-monthly-transactions-i/README.md) | Medium | Database |
 | 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy | Database |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](1312-minimum-insertion-steps-to-make-a-string-palindrome/README.md) | Hard | String, Dynamic Programming |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Medium | Hash Table, String, Greedy, Counting |
@@ -83,7 +84,7 @@
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Database |
 | 3432 | [Count Partitions with Even Sum Difference](3432-count-partitions-with-even-sum-difference/README.md) | Array, Math, Prefix Sum |
 
-### Medium (40)
+### Medium (41)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -122,6 +123,7 @@
 | 1070 | [Product Sales Analysis III](1070-product-sales-analysis-iii/README.md) | Database |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Array, Breadth-First Search, Matrix |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | String, Dynamic Programming, Longest Common Subsequence |
+| 1193 | [Monthly Transactions I](1193-monthly-transactions-i/README.md) | Database |
 | 1400 | [Construct K Palindrome Strings](1400-construct-k-palindrome-strings/README.md) | Hash Table, String, Greedy, Counting |
 | 1462 | [Course Schedule IV](1462-course-schedule-iv/README.md) | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort |
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Array, Binary Search, Depth-First Search, Breadth-First Search, Union-Find, Heap (Priority Queue), Matrix, Dijkstra's Algorithm |
@@ -280,13 +282,14 @@
 </details>
 
 <details>
-<summary>Database (6)</summary>
+<summary>Database (7)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium |
 | 1070 | [Product Sales Analysis III](1070-product-sales-analysis-iii/README.md) | Medium |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/README.md) | Easy |
+| 1193 | [Monthly Transactions I](1193-monthly-transactions-i/README.md) | Medium |
 | 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy |
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium |
@@ -607,13 +610,14 @@
 ## By Language
 
 <details>
-<summary>postgresql (6)</summary>
+<summary>postgresql (7)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium |
 | 1070 | [Product Sales Analysis III](1070-product-sales-analysis-iii/README.md) | Medium |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/README.md) | Easy |
+| 1193 | [Monthly Transactions I](1193-monthly-transactions-i/README.md) | Medium |
 | 1211 | [Queries Quality and Percentage](1211-queries-quality-and-percentage/README.md) | Easy |
 | 1731 | [The Number of Employees Which Report to Each Employee](1731-the-number-of-employees-which-report-to-each-employee/README.md) | Easy |
 | 1934 | [Confirmation Rate](1934-confirmation-rate/README.md) | Medium |
@@ -678,6 +682,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1193 | [Monthly Transactions I](1193-monthly-transactions-i/README.md) | Medium | 2026-12-29 |
 | 1070 | [Product Sales Analysis III](1070-product-sales-analysis-iii/README.md) | Medium | 2026-12-27 |
 | 0034 | [Find First and Last Position of Element in Sorted Array](0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | 2026-12-25 |
 | 0570 | [Managers with at Least 5 Direct Reports](0570-managers-with-at-least-5-direct-reports/README.md) | Medium | 2026-12-14 |
@@ -692,4 +697,3 @@
 | 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium | 2026-12-06 |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | 2026-12-06 |
 | 0802 | [Find Eventual Safe States](0802-find-eventual-safe-states/README.md) | Medium | 2026-12-05 |
-| 0210 | [Course Schedule II](0210-course-schedule-ii/README.md) | Medium | 2026-12-05 |
